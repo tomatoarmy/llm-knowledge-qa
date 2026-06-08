@@ -1,0 +1,35 @@
+岗位名称：AI 大模型开发实习生
+地点：天津
+实习周期：5 天/周，6 个月
+学历要求：硕士
+薪资范围：200-300 元/天
+
+岗位关键词：
+agent、深度学习、大模型算法、多模态算法、算法工程化、Python、OpenAI SDK、LoRA、PEFT、QLoRA、bitsandbytes、DeepSpeed、Flask、FastAPI、Django、Profiling、RAG、Prompt Engineering、LangChain、AutoGPT、Hugging Face Transformers、Datasets、RESTful API、gRPC、容器化部署。
+
+岗位职责摘要：
+1. 结合业务场景做二次开发，输出可运行的 PoC 或微服务。
+2. 使用 OpenAI 官方 SDK 以及 LoRA、PEFT、QLoRA、bitsandbytes、DeepSpeed 等工具进行模型微调、量化和推理优化。
+3. 选择并维护 Python Web 框架，如 Flask、FastAPI 或 Django，实现推理服务接口。
+4. 基于日志和 Profiling 工具定位性能瓶颈，并提出优化方案。
+5. 撰写技术方案、实验报告和用户文档。
+
+任职要求摘要：
+1. 计算机、软件、数学等相关专业，研究生及以上，2027 年毕业生优先。
+2. CET-6 或同等水平以上，能够快速阅读英文论文和技术博客。
+3. Python 基础扎实，熟悉虚拟环境、依赖管理和单元测试。
+4. 日常使用 Git 和 GitHub，熟悉 Fork、PR、CI 等常见协作流程。
+5. 熟悉 OpenAI Python SDK 等大模型 API 调用。
+6. 掌握 Prompt Engineering，包括 Few-shot、Chain-of-Thought 等策略。
+7. 了解 RAG 系统，包括文本分块、检索优化和向量数据库使用。
+8. 有 Agent 开发经验，了解 LangChain、AutoGPT 等框架，熟悉多轮对话和意图识别技术。
+9. 了解 Hugging Face Transformers 与 Datasets 生态。
+10. 至少深入使用过 Flask、FastAPI、Django 中的一种，能编写 RESTful 或 gRPC API。
+11. 理解 TCP/IP、容器网络、反向代理，能够独立完成容器化端到端部署。
+12. 具备阅读源码、调试 profiling、快速定位错误的能力。
+
+简历匹配表达：
+1. 可以突出“PyTorch 全流程深度学习项目经验”，尤其是数据处理、模型训练、评估和可视化。
+2. 可以突出“条件扩散模型地质参数反演”，对应深度学习、大模型算法和算法工程化。
+3. 可以补充“OpenAI SDK、RAG、Agent、FastAPI 推理服务”的项目或实验经历。
+4. 面试时重点说明如何把科研模型变成可运行服务，包括接口设计、日志记录、性能分析和部署。

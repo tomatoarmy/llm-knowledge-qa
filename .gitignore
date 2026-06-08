@@ -1,0 +1,23 @@
+# 密钥，绝不上传！
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 向量库/模型缓存
+faiss_index/
+.cache/
+
+# QLoRA 训练产物
+outputs/
+lora_adapter/
+*.bin
+*.safetensors
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
